@@ -10,9 +10,17 @@
 ![](https://github.com/arvindtota/ASE-Lab-Assignment-10/blob/master/Documentation/maps.png)
 
 ## Heroku:
-![](https://github.com/arvindtota/ASE-Lab-Assignment-10/blob/master/Documentation/herocmd.PNG)
+![](https://github.com/arvindtota/ASE-Lab-Assignment-10/blob/master/Documentation/h1.PNG)
 
-![](https://github.com/arvindtota/ASE-Lab-Assignment-10/blob/master/Documentation/herokudep.PNG)
+![](https://github.com/arvindtota/ASE-Lab-Assignment-10/blob/master/Documentation/h2.PNG)
+
+![](https://github.com/arvindtota/ASE-Lab-Assignment-10/blob/master/Documentation/h3.PNG)
+
+![](https://github.com/arvindtota/ASE-Lab-Assignment-10/blob/master/Documentation/h4.PNG)
+
+![](https://github.com/arvindtota/ASE-Lab-Assignment-10/blob/master/Documentation/h5.PNG)
+
+https://boiling-cliffs-28700.herokuapp.com/
 
 ### This is all about Lab Assignment 10
 
